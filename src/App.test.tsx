@@ -20,7 +20,7 @@ describe('vitrine Bômî',()=>{
  it('crée un colis fictif, ouvre son suivi puis réinitialise les exemples',async()=>{
   const user=userEvent.setup();render(<App/>);
   await user.click(screen.getByRole('button',{name:'Ajouter un colis fictif'}));
-  await user.type(screen.getByLabelText('Marchandise'),'Igname');
+  await user.type(screen.getByPlaceholderText('Ex. maïs'),'Igname');
   await user.type(screen.getByLabelText('Commune de départ'),'Dassa');
   await user.type(screen.getByLabelText('Commune de destination'),'Bohicon');
   expect(screen.getByText('Tarif de démonstration, non contractuel.')).toBeInTheDocument();
@@ -37,7 +37,7 @@ describe('vitrine Bômî',()=>{
  it('refuse un départ identique à la destination',async()=>{
   const user=userEvent.setup();render(<App/>);
   await user.click(screen.getByRole('button',{name:'Ajouter un colis fictif'}));
-  await user.type(screen.getByLabelText('Marchandise'),'Maïs');
+  await user.type(screen.getByPlaceholderText('Ex. maïs'),'Maïs');
   await user.type(screen.getByLabelText('Commune de départ'),'Bohicon');
   await user.type(screen.getByLabelText('Commune de destination'),'Bohicon');
   await user.click(screen.getByRole('button',{name:'Ajouter le colis fictif'}));

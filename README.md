@@ -29,3 +29,7 @@ Les illustrations sont réalisées en CSS et SVG dans le projet ; les icônes pr
 ## Accessibilité
 
 Le site comprend un lien d’évitement, des repères de focus, un menu refermable avec Échap, un retour du focus et une démo navigable au clavier. Les tests incluent une vérification structurelle avec axe-core sous jsdom ; les contrastes et le rendu réel ne peuvent pas être entièrement vérifiés dans cet environnement et nécessitent un contrôle dans de vrais navigateurs et avec des technologies d’assistance.
+
+## Scénario de mutualisation
+
+La section « Mutualisation » permet de créer un lot fictif Dantokpa → Bohicon, rejoindre deux lots d’exemple, comparer et choisir une offre, ajuster la pondération poids/volume et les frais, puis simuler le suivi et la réception de chaque lot. Les parts entières sont réparties selon les scores avec la méthode des plus forts restes. La simulation est conservée en mémoire uniquement et disparaît au rechargement. Les estimations ne sont pas des devis, les transporteurs ne sont pas vérifiés et aucune isolation réelle des comptes n’existe.
